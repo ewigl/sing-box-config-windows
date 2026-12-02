@@ -23,6 +23,7 @@
       },
       {
         "process_name": [
+          "c001apk.exe",
           "piliplus.exe",
           "Weixin.exe",
           "WeChatAppEx.exe"
@@ -32,26 +33,13 @@
       {
         "process_name": [
           "eldenring.exe",
-          "NoRestForTheWicked.exe",
-          "ForzaHorizon4.exe"
+          "NoRestForTheWicked.exe"
         ],
         "outbound": "🎮 Games"
       },
       {
-        "rule_set": "google",
-        "outbound": "✨ Google"
-      },
-      {
-        "rule_set": "imgur",
-        "outbound": "🖼️ Imgur"
-      },
-      {
         "rule_set": "microsoft",
         "outbound": "Ⓜ Microsoft"
-      },
-      {
-        "rule_set": "openai",
-        "outbound": "🎨 OpenAI"
       },
       {
         "rule_set": "steam@cn",
@@ -67,10 +55,7 @@
         "type": "remote",
         "tag": [
           "cn",
-          "google",
-          "imgur",
           "microsoft",
-          "openai",
           "private",
           "steam@cn"
         ],
